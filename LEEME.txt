@@ -1,0 +1,34 @@
+FIT TRACK — instalación en iPhone
+
+CONTENIDO
+- index.html: aplicación
+- styles.css: diseño oscuro negro y verde
+- app.js: rutinas, dieta y seguimiento
+- manifest.webmanifest, sw.js: soporte PWA/offline
+- icon-192.png e icon-512.png: iconos
+
+IMPORTANTE
+Para instalarla como aplicación en iPhone, los archivos deben estar publicados en una dirección HTTPS.
+No basta con abrir index.html desde Archivos: iOS no permite instalar una PWA desde un archivo local.
+
+PASOS
+1. Publica el contenido de la carpeta FIT_TRACK en un alojamiento HTTPS estático (por ejemplo, GitHub Pages o Netlify).
+2. Abre la URL publicada en Safari en tu iPhone.
+3. Pulsa Compartir.
+4. Selecciona “Añadir a pantalla de inicio”.
+5. Confirma “Añadir”. FIT TRACK aparecerá como icono y se abrirá en modo aplicación.
+
+DATOS Y PRIVACIDAD
+- Los registros se guardan localmente en el almacenamiento del navegador de ese dispositivo.
+- No hay cuenta, servidor ni sincronización entre dispositivos.
+- Evita borrar los datos del sitio si quieres conservar el historial.
+- En la pestaña Progreso puedes exportar las mediciones a CSV.
+
+FUNCIONES
+- Rutinas de lunes, miércoles y viernes con casillas de ejercicios.
+- Lista diaria de comidas, hábitos, agua y pasos.
+- Registro de peso, cintura, dominadas, fondos y notas.
+- Exportación CSV del historial.
+
+NOTA SOBRE NUTRICIÓN
+Las 2.400 kcal y los macros son objetivos iniciales estimados, no una prescripción médica. Ajusta según la evolución y consulta con un profesional si tienes necesidades clínicas.
